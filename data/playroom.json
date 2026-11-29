@@ -1,0 +1,37 @@
+{
+  "characters": [
+    "a dragon who sneezes confetti",
+    "a raccoon with a very full pocket",
+    "a rabbit wearing enormous wellies",
+    "a whale who loves knock-knock jokes",
+    "a librarian with a talking bookmark",
+    "a very polite sandwich"
+  ],
+  "settings": [
+    "inside a cloud with a doorbell",
+    "at a library after closing time",
+    "on a tiny island made of toast",
+    "in a treehouse above the moon",
+    "at the bottom of a very bubbly sea",
+    "on a bus driven by a duck"
+  ],
+  "surprises": [
+    "all the clocks started hiccuping",
+    "a mysterious parcel began to sing",
+    "the floor turned into a bouncy castle",
+    "somebody had borrowed every colour blue",
+    "a very small door opened in the ceiling",
+    "the picnic basket politely asked for a holiday"
+  ],
+  "bingo": [
+    { "id": "voice", "text": "Give a character a silly voice" },
+    { "id": "notice", "text": "Notice something in a picture" },
+    { "id": "question", "text": "Ask a what-if question" },
+    { "id": "reread", "text": "Read a favourite bit twice" },
+    { "id": "ending", "text": "Imagine a different ending" },
+    { "id": "share", "text": "Share a page with someone" },
+    { "id": "draw", "text": "Draw a character from memory" },
+    { "id": "newword", "text": "Find a word you want to know" },
+    { "id": "choose", "text": "Choose your next adventure" }
+  ]
+}
